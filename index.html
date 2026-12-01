@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Presentation 16:9 — Lotus's Ladprao</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-cover-slide">
+  <div class="viewport" id="viewport">
+    <main class="stage-16-9" id="stage">
+      <!-- ==========================================
+           GLOBAL UNIFIED TOP NAVIGATION BAR (my Lotus's Style)
+           ========================================== -->
+      <header class="wollo-global-topbar" id="globalTopbar" data-no-nav>
+        <button type="button" class="wollo-brand-btn" data-jump-slide="0">
+          <span class="lotus-my">my</span><span class="wollo-wordmark">Lotus<span class="lotus-apos">’s</span></span>
+        </button>
+
+        <nav class="wollo-chapter-pillbar" aria-label="หมวดการนำเสนอ">
+          <button type="button" class="chapter-link is-active" data-chapter="cover" data-jump-slide="0">
+            หน้าปก
+          </button>
+          <button type="button" class="chapter-link" data-chapter="store" data-jump-slide="1">
+            สาขา &amp; แผนกของสด
+          </button>
+          <button type="button" class="chapter-link" data-chapter="competitor" data-jump-slide="9">
+            วิเคราะห์คู่แข่ง
+          </button>
+          <button type="button" class="chapter-link" data-chapter="swot" data-jump-slide="12">
+            SWOT Analysis
+          </button>
+          <button type="button" class="chapter-link" data-chapter="stp" data-jump-slide="16">
+            STP Analysis
+          </button>
+          <button type="button" class="chapter-link" data-chapter="7p" data-jump-slide="19">
+            7P Marketing
+          </button>
+          <button type="button" class="chapter-link" data-chapter="monthly" data-jump-slide="26">
+            ฝึกงานรายเดือน
+          </button>
+          <button type="button" class="chapter-link" data-chapter="problems" data-jump-slide="31">
+            ปัญหา &amp; แนวทางแก้
+          </button>
+        </nav>
+
+        <div class="wollo-top-right">
+          <span class="wollo-meta-lbl">สาขาลาดพร้าว</span>
+          <span class="wollo-black-pill">Supervisor Track</span>
+        </div>
+      </header>
+
+      <!-- Deck Track:
+           Pane 0 = Slide 1 Cover
+           Pane 1 = Unified 1:1 3D World (Slides 2–12)
+           Pane 2 = Single-Card Stacked SWOT Deck (Slides 13–16)
+           Pane 3 = Single-Card Stacked STP Deck (Slides 17–19)
+           Pane 4 = Single-Card Stacked 7P Marketing Deck (Slides 20–26) -->
+      <div class="slides-track" id="slidesTrack">
+        <!-- ==========================================
+             SLIDE 1: Original Editorial Full-Bleed Cover Hero
+             ========================================== -->
+        <section class="slide slide-hero is-active" id="slide1Section" data-slide="1">
+          <img
+            src="assets/lotus-ladprao.jpg"
+            alt="Lotus's สาขาลาดพร้าว"
+            class="hero-bg-image"
+          />
+          <div class="hero-scrim"></div>
+
+          <div class="hero-layout">
+            <div class="editorial-col">
+              <div class="top-brand-row anim-item" style="--delay: 0.08s">
+                <div class="brand-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M8.5 5a3.5 3.5 0 0 1 3.5 3.5V11H9.5a3.5 3.5 0 1 1-1-6Zm7 0a3.5 3.5 0 1 1-1 6H12V8.5A3.5 3.5 0 0 1 15.5 5Zm-7 14a3.5 3.5 0 1 1 1-6H12v2.5A3.5 3.5 0 0 1 8.5 19Zm7 0A3.5 3.5 0 0 1 12 15.5V13h2.5a3.5 3.5 0 1 1 1 6Z" />
+                  </svg>
+                </div>
+                <div class="brand-micro-copy">
+                  <strong>Lotus’s Ladprao</strong>
+                  <span>Internship <u>Supervisor Track</u></span>
+                </div>
+              </div>
+
+              <div class="editorial-body">
+                <h1 class="display-wordmark anim-item" style="--delay: 0.16s">
+                  Sujitra<br />Noicharoen
+                </h1>
+
+                <hr class="hairline anim-item" style="--delay: 0.24s" />
+
+                <p class="lead-copy anim-item" style="--delay: 0.32s">
+                  สรุปผลการฝึกปฏิบัติงานตำแหน่ง Supervisor<br />
+                  แผนกผักผลไม้ เนื้อซีฟู้ด และเบเกอรี่ — โลตัส สาขาลาดพร้าว
+                </p>
+
+                <div class="social-proof-row anim-item" style="--delay: 0.4s">
+                  <div class="avatar-wrap">
+                    <span class="avatar-rays" aria-hidden="true"></span>
+                    <div class="avatar-badge">SN</div>
+                  </div>
+                  <div class="proof-text">
+                    <div class="proof-top">
+                      <span>นักศึกษาฝึกงาน Supervisor</span>
+                      <span class="slash">/</span>
+                      <strong class="star-score">★ 3 แผนก</strong>
+                    </div>
+                    <div class="proof-sub">รู้สึกดีดี ทุกวัน ที่โลตัส • สาขาลาดพร้าว</div>
+                  </div>
+                </div>
+
+                <hr class="hairline anim-item" style="--delay: 0.46s" />
+              </div>
+            </div>
+
+            <div class="floating-layer">
+              <div class="glass-feature-card anim-item" style="--delay: 0.48s">
+                <div class="feature-thumb">
+                  <img src="assets/lotus-ladprao.jpg" alt="Lotus's Sign" />
+                  <span class="thumb-tag">Lotus’s</span>
+                </div>
+                <div class="feature-info">
+                  <div class="feature-title">โลตัส สาขาลาดพร้าว</div>
+                  <div class="feature-sub">เปิดบริการทุกวัน</div>
+                  <div class="feature-metric">08:00 – 22:00</div>
+                  <div class="rating-pill">★ Fresh Supervisor</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             SLIDES 2–12: UNIFIED 1:1 3D WORLD STAGE
+             ========================================== -->
+        <section class="slide slide-unified-3d" id="unified3dSection">
+          <div class="canvas-3d-wrap" id="unified3dContainer">
+            <canvas id="unified3dCanvas"></canvas>
+            <div class="pins-3d-layer" id="unifiedPinsLayer"></div>
+          </div>
+
+          <!-- SLIDES 2–9 UI OVERLAY -->
+          <div class="world-ui-overlay" id="slide2Overlay">
+            <aside class="wollo-side-card">
+              <div class="side-tag-row s2-anim" style="--delay: 0.04s">
+                <span class="side-step-dot" id="s2StepDot"></span>
+                <span class="side-eyebrow" id="s2Eyebrow">02 • EXTERIOR &amp; SURROUNDINGS</span>
+              </div>
+
+              <div class="side-main-body">
+                <h2 class="side-display-title s2-anim" style="--delay: 0.08s" id="s2Title">
+                  Lotus’s Ladprao
+                </h2>
+
+                <p class="side-subtitle s2-anim" style="--delay: 0.12s" id="s2Subtitle">
+                  ภาพรวมอาคารโลตัส สาขาลาดพร้าว &amp; บริบทพื้นที่ด้านหน้า
+                </p>
+
+                <div class="bldg-specs-grid s2-anim" style="--delay: 0.16s" id="s2StatsGrid">
+                  <div class="spec-box">
+                    <strong class="spec-num" id="s2Stat1Val">120<small>m</small></strong>
+                    <span class="spec-lbl" id="s2Stat1Lbl">ความยาวอาคาร</span>
+                  </div>
+                  <div class="spec-box">
+                    <strong class="spec-num" id="s2Stat2Val">70<small>m</small></strong>
+                    <span class="spec-lbl" id="s2Stat2Lbl">หน้ากว้างติดถนน</span>
+                  </div>
+                  <div class="spec-box">
+                    <strong class="spec-num" id="s2Stat3Val">3<small>ชั้น</small></strong>
+                    <span class="spec-lbl" id="s2Stat3Lbl">ความสูงตัวอาคาร</span>
+                  </div>
+                </div>
+
+                <div class="loc-facts s2-anim" style="--delay: 0.2s" id="s2FactsBox">
+                  <div class="loc-fact-item">
+                    <span class="fact-label" id="s2Fact1Label">ด้านหน้ามีอะไร &amp; ติดกับอะไร (ทิศตะวันตก)</span>
+                    <span class="fact-val" id="s2Fact1Val">ด้านหน้าติด ถ.พหลโยธิน และแนวรถไฟฟ้า BTS สายสีเขียว • โซนร้านเช่าหน้าอาคาร (CQK, Watsons, Fuji, MR.D.I.Y.)</span>
+                  </div>
+                  <div class="loc-fact-item" id="s2Fact2Wrap">
+                    <span class="fact-label" id="s2Fact2Label">พื้นที่รอบข้างสาขา (ซ้าย • ขวา • ด้านหลัง)</span>
+                    <span class="fact-val" id="s2Fact2Val">• ด้านซ้าย: คอนโด ไลฟ์ ลาดพร้าว (Life Ladprao)<br />• ด้านขวา: คอนโด LIFE พหลฯ - ลาดพร้าว (LIFE Phahon - Ladprao)<br />• ด้านหลัง: เดอะ ไลน์ พหลโยธิน พาร์ค และทางออกด้านหลังติดชุมชน</span>
+                  </div>
+                </div>
+              </div>
+            </aside>
+
+            <div class="orbit-hint" id="s2OrbitHint">🖱️ ลากเมาส์หมุนโมเดล 3D • คลิกซีกขวาเพื่อไปสไลด์ถัดไปตามลำดับ</div>
+          </div>
+
+          <!-- SLIDES 10–12 UI OVERLAY -->
+          <div class="world-ui-overlay" id="slide3Overlay">
+            <aside class="wollo-side-card">
+              <div class="side-tag-row s3-anim" style="--delay: 0.04s">
+                <span class="side-step-dot" id="s3StepDot"></span>
+                <span class="side-eyebrow" id="s3Eyebrow">10 • 3D COMPETITOR OVERVIEW</span>
+              </div>
+
+              <div class="side-main-body">
+                <h2 class="side-display-title s3-anim" style="--delay: 0.08s" id="s3Title">
+                  Competitor Overview
+                </h2>
+
+                <p class="side-subtitle s3-anim" style="--delay: 0.12s" id="s3Subtitle">
+                  ภาพรวมคู่แข่งหลักรอบสาขา ได้แก่ เซ็นทรัล ลาดพร้าว (Tops Food Hall) ฝั่งตรงข้าม ถ.พหลโยธิน และ บิ๊กซี เอ็กซ์ตร้า ลาดพร้าว 2 (+ HomePro) บน ถ.ลาดพร้าว
+                </p>
+
+                <div class="bldg-specs-grid s3-anim" style="--delay: 0.16s" id="s3StatsGrid">
+                  <div class="spec-box">
+                    <strong class="spec-num" id="s3Stat1Val">8,400<small>m²</small></strong>
+                    <span class="spec-lbl" id="s3Stat1Lbl">ฐานอาคาร โลตัส (x3 ชั้น)</span>
+                  </div>
+                  <div class="spec-box">
+                    <strong class="spec-num" id="s3Stat2Val">52,742<small>m²</small></strong>
+                    <span class="spec-lbl" id="s3Stat2Lbl">พื้นที่ เซ็นทรัล ลาดพร้าว</span>
+                  </div>
+                  <div class="spec-box">
+                    <strong class="spec-num" id="s3Stat3Val">45,274<small>m²</small></strong>
+                    <span class="spec-lbl" id="s3Stat3Lbl">พื้นที่ Big C Extra 2</span>
+                  </div>
+                </div>
+
+                <div class="comp-list s3-anim" style="--delay: 0.2s" id="s3CompList">
+                  <div class="comp-row comp-self" id="s3Row1">
+                    <span class="comp-dot" id="s3Dot1" style="background:#00a69c"></span>
+                    <div class="comp-meta">
+                      <strong id="s3Row1Title">โลตัส ลาดพร้าว (โมเดลอาคารจริงจากหน้า 2)</strong>
+                      <small id="s3Row1Sub">อาคาร 120×70 ม. 3 ชั้น (ฐาน 8,400 m² • ติด ถ.พหลโยธิน &amp; BTS)</small>
+                    </div>
+                    <span class="comp-dist dist-self" id="s3Badge1">สาขาของเรา</span>
+                  </div>
+
+                  <div class="comp-row" id="s3Row2">
+                    <span class="comp-dot" id="s3Dot2" style="background:#fbb016"></span>
+                    <div class="comp-meta">
+                      <strong id="s3Row2Title">เซ็นทรัล ลาดพร้าว + Tops Food Hall</strong>
+                      <small id="s3Row2Sub">พื้นที่ 52,741.67 m² (รอบแปลง 1.01 กม.) เยื้องฝั่งตรงข้าม ถ.พหลโยธิน</small>
+                    </div>
+                    <span class="comp-dist" id="s3Badge2">~220 ม.</span>
+                  </div>
+
+                  <div class="comp-row" id="s3Row3">
+                    <span class="comp-dot" id="s3Dot3" style="background:#c96b78"></span>
+                    <div class="comp-meta">
+                      <strong id="s3Row3Title">บิ๊กซี เอ็กซ์ตร้า ลาดพร้าว 2 + โฮมโปร</strong>
+                      <small id="s3Row3Sub">พื้นที่ 45,274.21 m² (รอบแปลง 853.96 ม.) เส้น ถ.ลาดพร้าว</small>
+                    </div>
+                    <span class="comp-dist" id="s3Badge3">1.59 กม.</span>
+                  </div>
+                </div>
+
+                <div class="view-switcher s3-anim" style="--delay: 0.24s" id="s3Switcher" data-no-nav>
+                  <div class="switcher-pills" id="compStepPills">
+                    <button type="button" class="comp-pill active" data-slide-idx="9">1. ภาพรวมคู่แข่ง</button>
+                    <button type="button" class="comp-pill" data-slide-idx="10">2. เซ็นทรัล &amp; Tops</button>
+                    <button type="button" class="comp-pill" data-slide-idx="11">3. Big C Extra 2</button>
+                    <button type="button" class="comp-pill" data-compcam="interchange">🌉 สะพานห้าแยก</button>
+                    <button type="button" class="comp-pill" data-compcam="satellite">🛰️ มุมสูง 1:1</button>
+                  </div>
+                </div>
+              </div>
+            </aside>
+
+            <div class="orbit-hint" id="s3OrbitHint">🖱️ ลากเมาส์หมุนแผนที่ 3D • คลิกซีกขวาเพื่อวิเคราะห์ เซ็นทรัล ลาดพร้าว &amp; Tops</div>
+          </div>
+
+          <!-- SLIDE 33: OUTRO THANK YOU & Q&A OVER SPINNING 3D MAP (Matches Slide 1 Layout!) -->
+          <div class="world-ui-overlay outro-ui-overlay" id="slideOutroOverlay">
+            <div class="hero-scrim"></div>
+
+            <div class="hero-layout">
+              <div class="editorial-col">
+                <div class="top-brand-row anim-item" style="--delay: 0.08s">
+                  <div class="brand-circle" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                      <path d="M8.5 5a3.5 3.5 0 0 1 3.5 3.5V11H9.5a3.5 3.5 0 1 1-1-6Zm7 0a3.5 3.5 0 1 1-1 6H12V8.5A3.5 3.5 0 0 1 15.5 5Zm-7 14a3.5 3.5 0 1 1 1-6H12v2.5A3.5 3.5 0 0 1 8.5 19Zm7 0A3.5 3.5 0 0 1 12 15.5V13h2.5a3.5 3.5 0 1 1 1 6Z" />
+                    </svg>
+                  </div>
+                  <div class="brand-micro-copy">
+                    <strong>Lotus’s Ladprao</strong>
+                    <span>Internship <u>Supervisor Track</u></span>
+                  </div>
+                </div>
+
+                <div class="editorial-body">
+                  <h1 class="display-wordmark anim-item" style="--delay: 0.16s">
+                    Thank You<br />&amp; Q&amp;A
+                  </h1>
+
+                  <hr class="hairline anim-item" style="--delay: 0.24s" />
+
+                  <p class="lead-copy anim-item" style="--delay: 0.32s">
+                    ขอขอบคุณคณะกรรมการและผู้ฟังทุกท่าน<br />
+                    ยินดีตอบคำถามและรับฟังข้อเสนอแนะเพิ่มเติม
+                  </p>
+
+                  <div class="social-proof-row anim-item" style="--delay: 0.4s">
+                    <div class="avatar-wrap">
+                      <span class="avatar-rays" aria-hidden="true"></span>
+                      <div class="avatar-badge">SN</div>
+                    </div>
+                    <div class="proof-text">
+                      <div class="proof-top">
+                        <span>Sujitra Noicharoen</span>
+                        <span class="slash">/</span>
+                        <strong class="star-score">★ 3 แผนกสด</strong>
+                      </div>
+                      <div class="proof-sub">รู้สึกดีดี ทุกวัน ที่โลตัส • สาขาลาดพร้าว</div>
+                    </div>
+                  </div>
+
+                  <hr class="hairline anim-item" style="--delay: 0.46s" />
+                </div>
+              </div>
+
+              <div class="floating-layer">
+                <div class="glass-feature-card anim-item" style="--delay: 0.48s">
+                  <div class="feature-thumb">
+                    <img src="assets/lotus-ladprao.jpg" alt="Lotus's Ladprao" />
+                    <span class="thumb-tag">Q &amp; A</span>
+                  </div>
+                  <div class="feature-info">
+                    <div class="feature-title">ช่วงถาม – ตอบ</div>
+                    <div class="feature-sub">Questions &amp; Answers</div>
+                    <div class="feature-metric">Thank You</div>
+                    <div class="rating-pill">★ โลตัส สาขาลาดพร้าว</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             SLIDES 13–16: SWOT ANALYSIS — ONE CARD AT A TIME!
+             ========================================== -->
+        <section class="slide slide-swot" id="swotSection">
+          <div class="wollo-swot-shell">
+            <div class="wollo-hero-center">
+              <h2 class="wollo-hero-title swot-anim" style="--delay: 0.06s">
+                Strategic SWOT Analysis
+                <span id="swotSubHeading">การ์ดที่ 1 / 4 — วิเคราะห์จุดแข็งภายในสาขา (Strengths)</span>
+              </h2>
+
+              <div class="swot-step-tabs swot-anim" style="--delay: 0.12s" data-no-nav>
+                <button type="button" class="swot-tab-btn is-active" data-slide-idx="12">
+                  S • Strengths
+                </button>
+                <button type="button" class="swot-tab-btn" data-slide-idx="13">
+                  W • Weaknesses
+                </button>
+                <button type="button" class="swot-tab-btn" data-slide-idx="14">
+                  O • Opportunities
+                </button>
+                <button type="button" class="swot-tab-btn" data-slide-idx="15">
+                  T • Threats
+                </button>
+              </div>
+            </div>
+
+            <div class="swot-single-stage swot-anim" style="--delay: 0.18s" data-active-swot="0" id="swotSingleStage">
+              <!-- Card 0: S — Strengths -->
+              <article class="swot-stack-card card-purple" data-swot-card="0">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">S</span>
+                    <div>
+                      <h3>Strengths • จุดแข็งของสาขา</h3>
+                      <p>INTERNAL FACTOR • ปัจจัยภายในที่เป็นข้อได้เปรียบของโลตัส สาขาลาดพร้าว</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">1 / 4 • Internal</span>
+                </header>
+
+                <ul class="swot-hero-slots p7-compact-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span><strong>ทำเลศักยภาพสูง:</strong> ติด ถ.พหลโยธิน และ BTS ห้าแยกลาดพร้าว พร้อมที่จอดรถรองรับ เข้าถึงสะดวกทั้งผู้โดยสารรถไฟฟ้าและผู้ขับรถยนต์</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span><strong>ครบจบในที่เดียวและราคาคุ้มค่า:</strong> ครอบคลุมทั้ง 3 แผนกอาหารสด (ผักผลไม้ เนื้อซีฟู้ด เบเกอรี่) และของใช้ประจำวันในราคาเข้าถึงง่าย</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">03</span>
+                    <span><strong>มาตรฐาน Cold Chain และคุมคุณภาพ:</strong> มีห้องเย็น-ห้องเตรียมหลังร้านแยกประเภท พร้อมระบบ FIFO / Red Zone และทำ RTC ลดความสูญเสีย</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">04</span>
+                    <span><strong>ระบบสมาชิก My Lotus’s และโปรโมชั่น:</strong> สิทธิประโยชน์สะสมแต้มและโปรโมชั่นต่อเนื่อง ช่วยกระตุ้นการซื้อซ้ำของลูกค้าประจำ</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Card 1: W — Weaknesses -->
+              <article class="swot-stack-card card-yellow" data-swot-card="1">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">W</span>
+                    <div>
+                      <h3>Weaknesses • จุดอ่อนและข้อจำกัด</h3>
+                      <p>INTERNAL FACTOR • ปัจจัยภายในที่ต้องเฝ้าระวังและพัฒนาปรับปรุง</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">2 / 4 • Internal</span>
+                </header>
+
+                <ul class="swot-hero-slots p7-compact-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span><strong>การรีโนเวทพื้นที่สาขาบางส่วน:</strong> มีการปิดพื้นที่และปรับเส้นทางสัญจรชั่วคราว อาจลดความสะดวกของลูกค้าในระหว่างปรับปรุง</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span><strong>อายุอาหารสดสั้นและความเสี่ยงด้าน Waste:</strong> ผักผลไม้ เนื้อสัตว์ ซีฟู้ด และเบเกอรี่เสื่อมสภาพเร็ว ต้องคุมสต็อกและคัด RTC ให้ทันเวลา</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">03</span>
+                    <span><strong>ความหนาแน่นช่วง Peak Hours และกำลังคน:</strong> ลูกค้าหนาแน่นช่วงเย็น-วันหยุด และต้องใช้เวลาสอนงานพนักงานพาร์ทไทม์ให้ได้มาตรฐาน</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">04</span>
+                    <span><strong>ข้อจำกัดพื้นที่แนวราบเทียบคู่แข่ง:</strong> พื้นที่ขายและลานจอดรถแนวราบมีขนาดจำกัดกว่าคู่แข่งที่รองรับการซื้อตุนปริมาณมาก (Stock-up)</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Card 2: O — Opportunities -->
+              <article class="swot-stack-card card-pink" data-swot-card="2">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">O</span>
+                    <div>
+                      <h3>Opportunities • โอกาสทางธุรกิจ</h3>
+                      <p>EXTERNAL FACTOR • ปัจจัยภายนอกที่ช่วยสร้างการเติบโตให้แผนกอาหารสด</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">3 / 4 • External</span>
+                </header>
+
+                <ul class="swot-hero-slots p7-compact-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span><strong>ฐานลูกค้าขนาดใหญ่รอบห้าแยกลาดพร้าว:</strong> รายล้อมด้วยคอนโด อาคารสำนักงาน โรงเรียน และจุดเชื่อม BTS/MRT สร้างทราฟฟิกตลอดวัน</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span><strong>เทรนด์อาหารพร้อมปรุงและ Delivery เติบโต:</strong> ต่อยอดสินค้าสดแพ็กพร้อมปรุง เบเกอรี่อบสด และการสั่งผ่านออนไลน์ / แอปจัดส่ง</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">03</span>
+                    <span><strong>ยกระดับประสบการณ์หลังรีโนเวทสาขา:</strong> พื้นที่โฉมใหม่และร้านเช่าที่ทันสมัยช่วยดึงดูดลูกค้ากลุ่มใหม่และเพิ่มเวลาการใช้บริการในห้าง</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">04</span>
+                    <span><strong>แคมเปญเทศกาลและโปรโมชั่น Fresh Food:</strong> จัดเซ็ตสินค้าและโปรโมชั่นร่วมสมาชิก My Lotus’s เพื่อเพิ่มยอดซื้อต่อบิล (Basket Size)</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Card 3: T — Threats -->
+              <article class="swot-stack-card card-black" data-swot-card="3">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">T</span>
+                    <div>
+                      <h3>Threats • อุปสรรคและการแข่งขัน</h3>
+                      <p>EXTERNAL FACTOR • ปัจจัยภายนอกและภาวะการแข่งขันในย่านห้าแยกลาดพร้าว</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">4 / 4 • External</span>
+                </header>
+
+                <ul class="swot-hero-slots p7-compact-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span><strong>การแข่งขันสูงจากคู่แข่งหลักในพื้นที่:</strong> ทั้ง Tops Food Hall เซ็นทรัล (~220 ม.) ในตลาดพรีเมียม และ Big C Extra 2 (+ HomePro) ในกลุ่มไฮเปอร์มาร์เก็ต</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span><strong>คู่แข่งทางเลือกนอกห้าง:</strong> ร้านสะดวกซื้อใต้คอนโด ตลาดชุมชน และแอปฟู้ดเดลิเวอรีที่แย่งส่วนแบ่งการซื้ออาหารประจำวัน</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">03</span>
+                    <span><strong>สภาพการจราจรติดขัดห้าแยกลาดพร้าว:</strong> การจราจรหนาแน่นช่วงเร่งด่วนอาจกระทบความสะดวกของลูกค้าที่เดินทางด้วยรถยนต์ส่วนตัว</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">04</span>
+                    <span><strong>ความผันผวนของต้นทุนและกำลังซื้อ:</strong> ราคาสินค้าเกษตร-เนื้อสัตว์ที่ปรับตัวและภาวะค่าครองชีพ ทำให้ลูกค้าเปรียบเทียบราคามากขึ้น</span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             SLIDES 17–19: STP MARKETING STRATEGY — SINGLE-CARD STACKED DECK!
+             ========================================== -->
+        <section class="slide slide-swot slide-stp" id="stpSection">
+          <div class="wollo-swot-shell">
+            <div class="wollo-hero-center">
+              <h2 class="wollo-hero-title swot-anim" style="--delay: 0.06s">
+                STP Marketing Strategy
+                <span id="stpSubHeading">การ์ดที่ 1 / 3 — การแบ่งส่วนตลาดออกเป็น 4 กลุ่มหลัก (Segmentation)</span>
+              </h2>
+
+              <div class="swot-step-tabs swot-anim" style="--delay: 0.12s" data-no-nav>
+                <button type="button" class="stp-tab-btn swot-tab-btn is-active" data-slide-idx="16">
+                  S • Segmentation
+                </button>
+                <button type="button" class="stp-tab-btn swot-tab-btn" data-slide-idx="17">
+                  T • Targeting
+                </button>
+                <button type="button" class="stp-tab-btn swot-tab-btn" data-slide-idx="18">
+                  P • Positioning
+                </button>
+              </div>
+            </div>
+
+            <div class="swot-single-stage swot-anim" style="--delay: 0.18s" data-active-stp="0" id="stpSingleStage">
+              <!-- Card 0: S — Segmentation -->
+              <article class="stp-stack-card card-purple" data-stp-card="0">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">S</span>
+                    <div>
+                      <h3>Segmentation • การแบ่งส่วนตลาด</h3>
+                      <p>4 CONSUMER SEGMENTS • แบ่งกลุ่มผู้บริโภคตามพฤติกรรมและความต้องการที่แตกต่างกัน</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">1 / 3 • Segmentation</span>
+                </header>
+
+                <ul class="swot-hero-slots stp-seg-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span><strong>กลุ่ม Home Cooks:</strong> ครอบครัวและผู้พักอาศัยในชุมชนหรือคอนโดรอบลาดพร้าว ต้องการวัตถุดิบสดและของใช้ในบ้าน</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span><strong>กลุ่มผู้เดินทางและผู้ใช้บริการในย่านลาดพร้าว:</strong> ต้องการอาหาร เครื่องดื่ม และสินค้าใช้ในชีวิตประจำวัน</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">03</span>
+                    <span><strong>กลุ่ม Urban Workers:</strong> คนทำงานในย่านลาดพร้าวและพหลโยธิน ต้องการอาหารพร้อมทานและความสะดวกในการซื้อสินค้า</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">04</span>
+                    <span><strong>กลุ่ม Price-Sensitive Shoppers (สายคุ้มค่า):</strong> ชาวชุมชนรอบข้าง เน้นซื้อสินค้าจัดโปรโมชั่น ป้ายเหลือง (Roll Back) หรือสินค้าตราโลตัส (House Brand)</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Card 1: T — Targeting -->
+              <article class="stp-stack-card card-yellow" data-stp-card="1">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">T</span>
+                    <div>
+                      <h3>Targeting • การเลือกกลุ่มเป้าหมาย</h3>
+                      <p>TARGET AUDIENCE • กำหนดกลุ่มเป้าหมายหลักและกลุ่มเป้าหมายรองของสาขาลาดพร้าว</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">2 / 3 • Targeting</span>
+                </header>
+
+                <ul class="swot-hero-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span><strong>กลุ่มเป้าหมายหลัก (Primary Target):</strong> ครอบครัวและผู้พักอาศัย / ผู้ประกอบอาหารที่บ้าน — <em>เหตุผล:</em> ต้องการอาหารสดและสินค้าอุปโภคบริโภคที่หลากหลายและคุ้มค่า แต่คุณภาพดี</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span><strong>กลุ่มเป้าหมายรอง (Secondary Target):</strong> คนทำงานและผู้เดินทาง / ลูกค้าออนไลน์ — <em>เหตุผล:</em> ต้องการความสะดวกในการซื้อสินค้าและบริการจัดส่ง</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Card 2: P — Positioning -->
+              <article class="stp-stack-card card-black" data-stp-card="2">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">P</span>
+                    <div>
+                      <h3>Positioning • การวางตำแหน่งทางการตลาด</h3>
+                      <p>BRAND POSITION • จุดยืนด้านความหลากหลายและความสะดวกเมื่อเทียบกับคู่แข่ง</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">3 / 3 • Positioning</span>
+                </header>
+
+                <div class="stp-pos-body">
+                  <ul class="swot-hero-slots">
+                    <li>
+                      <span class="slot-num">01</span>
+                      <span><strong>จุดยืนทางการตลาด:</strong> ไฮเปอร์มาร์เก็ตที่ตอบโจทย์การซื้อสินค้าครบในที่เดียว เน้นอาหารสด สินค้าอุปโภคบริโภคที่หลากหลาย และความคุ้มค่า</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">02</span>
+                      <span><strong>Lotus’s สาขาลาดพร้าว:</strong> มุ่งตอบสนองความต้องการของครอบครัว คนทำงาน และผู้พักอาศัยในพื้นที่</span>
+                    </li>
+                  </ul>
+
+                  <div class="stp-mini-map">
+                    <svg viewBox="0 0 430 235" class="perceptual-svg" role="img" aria-label="กราฟ Positioning Map เปรียบเทียบ Tops Food Hall, Lotus's ลาดพร้าว และ Big C Extra">
+                      <line x1="78" y1="54" x2="395" y2="54" stroke="#e2ecea" stroke-width="1" />
+                      <line x1="78" y1="102" x2="395" y2="102" stroke="#e2ecea" stroke-width="1" />
+                      <line x1="78" y1="150" x2="395" y2="150" stroke="#e2ecea" stroke-width="1" />
+                      <line x1="160" y1="26" x2="160" y2="195" stroke="#e2ecea" stroke-width="1" />
+                      <line x1="242" y1="26" x2="242" y2="195" stroke="#e2ecea" stroke-width="1" />
+                      <line x1="324" y1="26" x2="324" y2="195" stroke="#e2ecea" stroke-width="1" />
+
+                      <line x1="78" y1="26" x2="78" y2="208" stroke="#2d3836" stroke-width="2" />
+                      <polygon points="78,18 73,28 83,28" fill="#2d3836" />
+                      <line x1="60" y1="195" x2="398" y2="195" stroke="#2d3836" stroke-width="2" />
+                      <polygon points="406,195 396,190 396,200" fill="#2d3836" />
+
+                      <text x="78" y="13" text-anchor="middle" fill="#008a82" font-size="12.5" font-weight="700">
+                        ความหลากหลายสูง
+                      </text>
+                      <text x="404" y="217" text-anchor="end" fill="#008a82" font-size="12.5" font-weight="700">
+                        ความสะดวก
+                      </text>
+
+                      <line x1="78" y1="56" x2="232" y2="56" stroke="#d9536f" stroke-width="1.5" stroke-dasharray="4 4" />
+                      <line x1="232" y1="56" x2="232" y2="195" stroke="#d9536f" stroke-width="1.5" stroke-dasharray="4 4" />
+
+                      <line x1="78" y1="112" x2="202" y2="112" stroke="#00a69c" stroke-width="1.5" stroke-dasharray="4 4" />
+                      <line x1="202" y1="112" x2="202" y2="195" stroke="#00a69c" stroke-width="1.5" stroke-dasharray="4 4" />
+
+                      <line x1="78" y1="134" x2="294" y2="134" stroke="#e5980b" stroke-width="1.5" stroke-dasharray="4 4" />
+                      <line x1="294" y1="134" x2="294" y2="195" stroke="#e5980b" stroke-width="1.5" stroke-dasharray="4 4" />
+
+                      <circle cx="232" cy="56" r="9.5" fill="#d9536f" stroke="#ffffff" stroke-width="2" />
+                      <text x="248" y="60" fill="#2d3836" font-size="12.5" font-weight="700">
+                        Tops Food Hall
+                      </text>
+
+                      <circle cx="202" cy="112" r="14.5" fill="none" stroke="#76bc21" stroke-width="2" />
+                      <circle cx="202" cy="112" r="10" fill="#00a69c" stroke="#ffffff" stroke-width="2" />
+                      <text x="188" y="96" text-anchor="end" fill="#00837b" font-size="12.5" font-weight="700">
+                        Lotus’s ลาดพร้าว
+                      </text>
+
+                      <circle cx="294" cy="134" r="9.5" fill="#fbb016" stroke="#ffffff" stroke-width="2" />
+                      <text x="310" y="138" fill="#2d3836" font-size="12.5" font-weight="700">
+                        Big C Extra
+                      </text>
+                    </svg>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             SLIDES 20–26: 7P MARKETING MIX — SINGLE-CARD STACKED DECK!
+             (20=Product | 21=Price | 22=Place | 23=Promotion | 24=People | 25=Process | 26=Physical Evidence)
+             ========================================== -->
+        <section class="slide slide-swot slide-7p" id="p7Section">
+          <div class="wollo-swot-shell">
+            <div class="wollo-hero-center">
+              <h2 class="wollo-hero-title swot-anim" style="--delay: 0.06s">
+                7P Marketing Mix
+                <span id="p7SubHeading">การ์ดที่ 1 / 7 — กลยุทธ์ด้านผลิตภัณฑ์และความครบครันของสินค้า (Product)</span>
+              </h2>
+
+              <div class="swot-step-tabs p7-step-tabs swot-anim" style="--delay: 0.12s" data-no-nav>
+                <button type="button" class="p7-tab-btn swot-tab-btn is-active" data-slide-idx="19">
+                  1 • Product
+                </button>
+                <button type="button" class="p7-tab-btn swot-tab-btn" data-slide-idx="20">
+                  2 • Price
+                </button>
+                <button type="button" class="p7-tab-btn swot-tab-btn" data-slide-idx="21">
+                  3 • Place
+                </button>
+                <button type="button" class="p7-tab-btn swot-tab-btn" data-slide-idx="22">
+                  4 • Promotion
+                </button>
+                <button type="button" class="p7-tab-btn swot-tab-btn" data-slide-idx="23">
+                  5 • People
+                </button>
+                <button type="button" class="p7-tab-btn swot-tab-btn" data-slide-idx="24">
+                  6 • Process
+                </button>
+                <button type="button" class="p7-tab-btn swot-tab-btn" data-slide-idx="25">
+                  7 • Physical
+                </button>
+              </div>
+            </div>
+
+            <div class="swot-single-stage p7-single-stage swot-anim" style="--delay: 0.18s" data-active-p7="0" id="p7SingleStage">
+              <!-- Card 0: 1. Product -->
+              <article class="p7-stack-card card-purple" data-p7-card="0">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">P1</span>
+                    <div>
+                      <h3>Product • กลยุทธ์ด้านผลิตภัณฑ์</h3>
+                      <p>ASSORTMENT &amp; FRESHNESS • ความหลากหลายและคุณภาพสินค้าของโลตัส สาขาลาดพร้าว</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">1 / 7 • Product</span>
+                </header>
+
+                <ul class="swot-hero-slots p7-compact-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span><strong>อาหารสด:</strong> ผัก ผลไม้ เนื้อสัตว์ และอาหารทะเล</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span><strong>อาหารพร้อมทานและเบเกอรี่:</strong> อบสดใหม่และพร้อมบริการทุกวัน</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">03</span>
+                    <span><strong>สินค้าอุปโภคบริโภคและของใช้ในครัวเรือน:</strong> ครบครันสำหรับชีวิตประจำวัน</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">04</span>
+                    <span><strong>สินค้าตราโลตัสและสินค้าแบรนด์อื่น ๆ:</strong> เพื่อรองรับความต้องการที่หลากหลาย</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Card 1: 2. Price -->
+              <article class="p7-stack-card card-yellow" data-p7-card="1">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">P2</span>
+                    <div>
+                      <h3>Price • กลยุทธ์ด้านราคา</h3>
+                      <p>COMPETITIVE PRICING • การตั้งราคาเพื่อความคุ้มค่าและแข่งขันกับคู่แข่งในพื้นที่</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">2 / 7 • Price</span>
+                </header>
+
+                <ul class="swot-hero-slots p7-compact-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span>กลยุทธ์ราคาเพื่อแข่งขันกับ Big C Extra และ Tops Food Hall</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span>เน้นความคุ้มค่าของสินค้าอุปโภคบริโภคและอาหารสด</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">03</span>
+                    <span>ใช้โปรโมชั่นตามช่วงเวลาและป้าย RTC สำหรับสินค้าที่เข้าเกณฑ์</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">04</span>
+                    <span>My Lotus’s: สิทธิประโยชน์และคูปองสำหรับสมาชิก</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">05</span>
+                    <span>เปรียบเทียบราคาสินค้าชนิดและขนาดเดียวกัน โดยใช้ราคาสำรวจจริง</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Card 2: 3. Place -->
+              <article class="p7-stack-card card-pink" data-p7-card="2">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">P3</span>
+                    <div>
+                      <h3>Place • ช่องทางการจัดจำหน่ายและทำเลที่ตั้ง</h3>
+                      <p>LOCATION &amp; OMNICHANNEL • ทำเลศักยภาพและการเชื่อมโยงหน้าร้านกับออนไลน์</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">3 / 7 • Place</span>
+                </header>
+
+                <div class="p7-split-body">
+                  <ul class="swot-hero-slots p7-dense-slots">
+                    <li>
+                      <span class="slot-num">01</span>
+                      <span>โลตัส สาขาลาดพร้าว ตั้งอยู่บนถนนพหลโยธิน เขตจตุจักร</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">02</span>
+                      <span><strong>Store Format:</strong> ไฮเปอร์มาร์เก็ตขนาดใหญ่ รองรับการซื้อสินค้าหลากหลายประเภทในครั้งเดียว</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">03</span>
+                      <span><strong>Place:</strong> เข้าถึงกลุ่มครอบครัว คนทำงาน และผู้พักอาศัยในย่านลาดพร้าว–พหลโยธิน</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">04</span>
+                      <span><strong>Seamless Shopping:</strong> เชื่อมโยงหน้าร้านกับช่องทางออนไลน์ตามบริการที่สาขารองรับ</span>
+                    </li>
+                  </ul>
+
+                  <div class="p7-photo-col">
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/lotus-ladprao.jpg" alt="อาคารโลตัส สาขาลาดพร้าว" />
+                      <span class="photo-caption">โลตัส สาขาลาดพร้าว ติด ถ.พหลโยธิน &amp; BTS</span>
+                    </div>
+                    <div class="p7-photo-slot has-photo" style="background: #00a69c !important;">
+                      <img src="assets/p3-app.png" alt="แอปพลิเคชันสั่งซื้อออนไลน์และ Delivery ของ Lotus's" style="object-fit: contain; padding: 0.3cqw 0 1.4cqw;" />
+                      <span class="photo-caption">ช่องทางออนไลน์ / Home Delivery &amp; Pick Up</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card 3: 4. Promotion -->
+              <article class="p7-stack-card card-black" data-p7-card="3">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">P4</span>
+                    <div>
+                      <h3>Promotion • กลยุทธ์การส่งเสริมการตลาด</h3>
+                      <p>TRAFFIC GENERATION • เน้นการสร้าง “Traffic” หรือการดึงคนเข้าร้านอย่างต่อเนื่อง</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">4 / 7 • Promotion</span>
+                </header>
+
+                <ul class="swot-hero-slots p7-compact-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span><strong>Roll Back:</strong> การลดราคาสินค้าจำเป็นหมุนเวียนไป เพื่อให้ลูกค้ารู้สึกว่า “มาทุกอาทิตย์ มีของถูกทุกอาทิตย์”</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span><strong>Coupon Marketing:</strong> คูปองท้ายบิลมักจะเป็นส่วนลดสำหรับ “การซื้อครั้งถัดไป” (เช่น ซื้อครบ 300 ลด 30 บาท) เป็นกลยุทธ์ที่ทำให้ลูกค้าอยากกลับมาซื้อสินค้า ภายในระยะเวลาที่กำหนด (มักจะ 7–14 วัน)</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">03</span>
+                    <span><strong>Personalized Promotion:</strong> ผ่านแอป My Lotus’s ที่จะส่ง Notification ส่วนลดสินค้าที่ลูกค้า “ซื้อบ่อย” มาให้โดยเฉพาะ ซึ่งช่วยเพิ่ม Conversion Rate ได้ดีกว่าการหว่านโปรโมชั่นทั่วไป</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Card 4: 5. People -->
+              <article class="p7-stack-card card-purple" data-p7-card="4">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">P5</span>
+                    <div>
+                      <h3>People • โครงสร้างบุคลากรแผนก Fresh Food (4 แผนก)</h3>
+                      <p>FRESH FOOD TEAM • ผู้จัดการสาขา, Duty Manager, Supervisor และทีมงานทุกกะ</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">5 / 7 • People</span>
+                </header>
+
+                <div class="p7-people-wrap">
+                  <!-- Top Leadership Row -->
+                  <div class="people-mgmt-bar">
+                    <div class="mgmt-item">
+                      <span class="tier-lbl">ผู้จัดการสาขา</span>
+                      <span class="person-chip is-lead">คุณทิพย์</span>
+                    </div>
+                    <div class="mgmt-item">
+                      <span class="tier-lbl">Duty Manager</span>
+                      <span class="person-chip is-intern">พี่แอ๋ว (ดูแลแผนก Fresh Food)</span>
+                    </div>
+                  </div>
+
+                  <!-- 2x2 Grid of 4 Fresh Food Departments -->
+                  <div class="people-dept-grid">
+                    <!-- 1. Meat & Seafood -->
+                    <div class="dept-roster-card">
+                      <div class="dept-roster-head">
+                        <strong>1. Meat &amp; Seafood</strong>
+                        <span class="sup-pill">Sup: พี่ก้อย</span>
+                      </div>
+                      <div class="shift-row">
+                        <span class="shift-tag">กะเช้า</span>
+                        <div class="people-chips">
+                          <span class="person-chip">พี่ถาวร</span>
+                          <span class="person-chip">พี่เหมียว</span>
+                          <span class="person-chip">พี่ยุ้ย</span>
+                          <span class="person-chip">ดุ๊กดิ๊ก</span>
+                        </div>
+                      </div>
+                      <div class="shift-row">
+                        <span class="shift-tag">กะบ่าย</span>
+                        <div class="people-chips">
+                          <span class="person-chip">พี่พิมพ์</span>
+                          <span class="person-chip">พี่บีม</span>
+                          <span class="person-chip is-pt">PT: พี่เจ</span>
+                          <span class="person-chip is-pt">PT: ไอติม</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- 2. Produce -->
+                    <div class="dept-roster-card">
+                      <div class="dept-roster-head">
+                        <strong>2. Produce (ผักและผลไม้)</strong>
+                        <span class="sup-pill">Sup: พี่ทิพย์</span>
+                      </div>
+                      <div class="shift-row">
+                        <span class="shift-tag">กะเช้า</span>
+                        <div class="people-chips">
+                          <span class="person-chip">พี่ตุลา</span>
+                          <span class="person-chip">พี่กบ</span>
+                          <span class="person-chip is-pt">PT: ลุง (1 คน)</span>
+                        </div>
+                      </div>
+                      <div class="shift-row">
+                        <span class="shift-tag">กะบ่าย</span>
+                        <div class="people-chips">
+                          <span class="person-chip">พี่ปอนด์</span>
+                          <span class="person-chip">อิม</span>
+                          <span class="person-chip is-pt">PT: อั๋น</span>
+                          <span class="person-chip is-pt">PT: อาม่า</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- 3. Bakery -->
+                    <div class="dept-roster-card">
+                      <div class="dept-roster-head">
+                        <strong>3. Bakery (เบเกอรี่)</strong>
+                        <span class="sup-pill">Sup: พี่แอน</span>
+                      </div>
+                      <div class="shift-row">
+                        <span class="shift-tag">กะเช้า</span>
+                        <div class="people-chips">
+                          <span class="person-chip">พี่ออฟ</span>
+                        </div>
+                        <span class="shift-tag">กะกลาง</span>
+                        <div class="people-chips">
+                          <span class="person-chip">พี่เบน</span>
+                        </div>
+                      </div>
+                      <div class="shift-row">
+                        <span class="shift-tag">กะบ่าย</span>
+                        <div class="people-chips">
+                          <span class="person-chip">ฟาร์</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- 4. Meal Solution -->
+                    <div class="dept-roster-card">
+                      <div class="dept-roster-head">
+                        <strong>4. Meal Solution</strong>
+                        <span class="sup-pill">Sup: พี่แอน</span>
+                      </div>
+                      <div class="shift-row">
+                        <span class="shift-tag">กะเช้า</span>
+                        <div class="people-chips">
+                          <span class="person-chip">ป้านิด</span>
+                          <span class="person-chip">ป้าเมย์</span>
+                        </div>
+                      </div>
+                      <div class="shift-row">
+                        <span class="shift-tag">กะบ่าย</span>
+                        <div class="people-chips">
+                          <span class="person-chip">พี่กะปุ๊ก</span>
+                          <span class="person-chip">มิ๊นต์</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card 5: 6. Process -->
+              <article class="p7-stack-card card-yellow" data-p7-card="5">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">P6</span>
+                    <div>
+                      <h3>Process • กระบวนการทำงานและการให้บริการ</h3>
+                      <p>OPERATIONAL EXCELLENCE • มาตรฐานการดูแลความสด การชำระเงิน และการจัดส่ง</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">6 / 7 • Process</span>
+                </header>
+
+                <ul class="swot-hero-slots p7-process-slots">
+                  <li>
+                    <span class="slot-num">01</span>
+                    <span><strong>Fresh Food Quality Process:</strong> ผักสด: คัดแยกผักเก่าทันทีเมื่อของใหม่ลง ซีนแร็ปพลาสติกผักค้างคืนลดการเหี่ยว เช็กวันหมดอายุผักพร้อมทานทุกวัน • เนื้อสัตว์: คุมความเย็นตู้แช่คงที่ เรียงสินค้าแบบ FIFO (เข้าก่อน-ออกก่อน) พลิกกลับด้านเนื้อสัตว์บนถาดสม่ำเสมอไม่ให้ผิวแห้งตึง • อาหารทะเล: โรยน้ำแข็งบดรองด้านล่างและคลุมด้านบนมิดชิดเพื่อคงความสดและสีสัน</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">02</span>
+                    <span><strong>In-Store Checkout Process:</strong> จัดโซนสินค้าชัดเจน เดินง่าย ชำระเงินที่เคาน์เตอร์แคชเชียร์ด้านหน้าร้าน • เชื่อมต่อระบบสมาชิก My Lotus’s ทันทีตอนจ่ายเงิน เพื่อสะสมแต้มและใช้คูปองส่วนลดดึงดูดลูกค้า</span>
+                  </li>
+                  <li>
+                    <span class="slot-num">03</span>
+                    <span><strong>Seamless &amp; Delivery Process:</strong> สาขาลาดพร้าวมีพื้นที่จอดรถรองรับลูกค้าที่เดินทางมาด้วยรถยนต์ พร้อมทางเลือกการสั่งซื้อผ่าน Lotus’s App และบริการจัดส่งตามพื้นที่ให้บริการ ลูกค้าสามารถเลือกซื้อสินค้าภายในศูนย์การค้าหรือใช้บริการออนไลน์ได้ตามความสะดวก</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Card 6: 7. Physical Evidence -->
+              <article class="p7-stack-card card-black" data-p7-card="6">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">P7</span>
+                    <div>
+                      <h3>Physical Evidence • ลักษณะทางกายภาพและสิ่งแวดล้อม</h3>
+                      <p>STORE ENVIRONMENT • สิ่งอำนวยความสะดวก พื้นที่จอดรถ และการปรับปรุงสาขา</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">7 / 7 • Physical Evidence</span>
+                </header>
+
+                <div class="p7-split-body">
+                  <ul class="swot-hero-slots p7-compact-slots">
+                    <li>
+                      <span class="slot-num">01</span>
+                      <span>สาขาลาดพร้าวเป็นศูนย์การค้ามีพื้นที่และสิ่งอำนวยความสะดวกสำหรับผู้มาใช้บริการ</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">02</span>
+                      <span>มีพื้นที่จอดรถรองรับลูกค้าที่เดินทางด้วยรถยนต์ เพิ่มความสะดวกในการเข้าถึงร้าน</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">03</span>
+                      <span>ปัจจุบันอยู่ระหว่างการปรับปรุง/รีโนเวทบางส่วน อาจมีการปิดพื้นที่ชั่วคราวและปรับเส้นทางสัญจรภายใน</span>
+                    </li>
+                  </ul>
+
+                  <div class="p7-photo-col single-slot">
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/p7-renovation.jpg" alt="ทางเดินระหว่างปรับปรุงรีโนเวทสาขาลาดพร้าว" />
+                      <span class="photo-caption">พื้นที่ทางเดินระหว่างปรับปรุงรีโนเวทสาขาลาดพร้าว</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             SLIDES 27–31: MONTHLY INTERNSHIP WORK — 5-CARD STACKED DECK!
+             (27=เดือน 1 แผนกผัก | 28=เดือน 1 งานหน้าร้าน | 29=เดือน 2 Meat & Seafood | 30=เดือน 2 การปิดแผนก | 31=เดือน 3 Bakery)
+             ========================================== -->
+        <section class="slide slide-swot slide-monthly" id="monthlySection">
+          <div class="wollo-swot-shell">
+            <div class="wollo-hero-center">
+              <h2 class="wollo-hero-title swot-anim" style="--delay: 0.06s">
+                การปฏิบัติงานแต่ละเดือน
+                <span id="monthlySubHeading">เดือนที่ 1 / แผนกผัก — กะเช้า 07.00 น. รับสินค้าและจัดเก็บ</span>
+              </h2>
+
+              <div class="swot-step-tabs monthly-step-tabs swot-anim" style="--delay: 0.12s" data-no-nav>
+                <button type="button" class="monthly-tab-btn swot-tab-btn is-active" data-slide-idx="26">
+                  เดือน 1 • รับสินค้าผัก
+                </button>
+                <button type="button" class="monthly-tab-btn swot-tab-btn" data-slide-idx="27">
+                  เดือน 1 • งานหน้าร้าน
+                </button>
+                <button type="button" class="monthly-tab-btn swot-tab-btn" data-slide-idx="28">
+                  เดือน 2 • Meat &amp; Seafood
+                </button>
+                <button type="button" class="monthly-tab-btn swot-tab-btn" data-slide-idx="29">
+                  เดือน 2 • การปิดแผนก
+                </button>
+                <button type="button" class="monthly-tab-btn swot-tab-btn" data-slide-idx="30">
+                  เดือน 3 • Bakery
+                </button>
+              </div>
+            </div>
+
+            <div class="swot-single-stage monthly-single-stage swot-anim" style="--delay: 0.18s">
+              <!-- Monthly Card 0 (Slide 27): เดือนที่ 1 | แผนกผัก -->
+              <article class="monthly-stack-card card-purple" data-monthly-card="0" data-stack-pos="0">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">M1</span>
+                    <div>
+                      <h3>เดือนที่ 1 | แผนกผัก — รับสินค้าและจัดเก็บ</h3>
+                      <p>กะเช้า • 07.00 น. • ตรวจรับสินค้า จัดทำเอกสาร และจัดเรียงเข้าห้องเย็น</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">1 / 5 • เดือนที่ 1 (กะเช้า)</span>
+                </header>
+
+                <div class="p7-split-body monthly-split-body">
+                  <ul class="swot-hero-slots monthly-slots">
+                    <li>
+                      <span class="slot-num">07:00</span>
+                      <span>เริ่มปฏิบัติงานและไปรับสินค้าเนื้อหมู–ไก่ ซึ่งรถจัดส่งมาถึงประมาณ 05.00–06.00 น.</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">ตรวจรับ</span>
+                      <span>ตรวจรับสินค้าและจัดทำเอกสารรับสินค้าให้เรียบร้อยก่อนนำสินค้าเข้าสต็อก</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">FIFO</span>
+                      <span>ตรวจสอบวันหมดอายุของหมูและไก่ จัดเรียงสินค้าในห้องเย็นตามลำดับวันหมดอายุ เพื่อสะดวกต่อการหมุนเวียนสินค้า</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">ความสด</span>
+                      <span>กรณีมีกุ้งหรือปลา เปลี่ยนน้ำแข็งใหม่เพื่อรักษาความสดระหว่างการจัดเก็บ</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">08:00</span>
+                      <span>รับสินค้าผัก ตรวจรับและจัดทำเอกสาร จากนั้นนำผักเข้าจัดเก็บในห้องเย็นและเตรียมเติมหน้าร้าน</span>
+                    </li>
+                  </ul>
+
+                  <div class="p7-photo-col">
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m1-receive.jpg" alt="ตรวจรับสินค้าผักสด" />
+                      <span class="photo-caption">ตรวจรับสินค้าผักสดในลังรับเข้า</span>
+                    </div>
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m1-coldroom-fifo.jpg" alt="ติดป้ายวันหมดอายุและจัดเรียงสินค้าในห้องเย็นตามลำดับ" />
+                      <span class="photo-caption">ติดป้ายวันหมดอายุและจัดเรียงลังหมู–ไก่ในห้องเย็นตามลำดับ FIFO</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Monthly Card 1 (Slide 28): เดือนที่ 1 | งานหน้าร้าน -->
+              <article class="monthly-stack-card card-pink" data-monthly-card="1" data-stack-pos="1">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">M1</span>
+                    <div>
+                      <h3>เดือนที่ 1 | งานหน้าร้าน — บริการลูกค้าและควบคุมคุณภาพ</h3>
+                      <p>แผนกผัก • กะเช้า • เติมสินค้า จุดเครื่องชั่ง ตรวจวันหมดอายุ และทำ RTC</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">2 / 5 • เดือนที่ 1 (หน้าร้าน)</span>
+                </header>
+
+                <div class="p7-split-body monthly-split-body">
+                  <ul class="swot-hero-slots monthly-slots">
+                    <li>
+                      <span class="slot-num">01</span>
+                      <span>หลังรับสินค้าเสร็จ นำผักจากห้องเย็นมาเติมบริเวณหน้าร้าน จัดเรียงให้เป็นระเบียบและสะดวกต่อการเลือกซื้อ</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">02</span>
+                      <span>ประจำจุดเครื่องชั่ง ให้บริการชั่งน้ำหนักสินค้าผักและผลไม้แก่ลูกค้า</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">03</span>
+                      <span>ตรวจสอบวันหมดอายุของสินค้าที่วางจำหน่าย คัดแยกสินค้าที่ใกล้หมดอายุออกจากสินค้าปกติ</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">04</span>
+                      <span>ดำเนินการ RTC (ลดราคาสินค้า) สำหรับสินค้าที่ยังผ่านเกณฑ์จำหน่ายของบริษัท เพื่อลดสินค้าคงเหลือและความสูญเสีย</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">05</span>
+                      <span>เรียนรู้การรับสินค้า การควบคุมสต็อก และการให้บริการลูกค้าควบคู่กัน</span>
+                    </li>
+                  </ul>
+
+                  <div class="p7-photo-col">
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m1-produce-display.jpg" alt="เติมและจัดเรียงผักหน้าร้าน" />
+                      <span class="photo-caption">เติมและจัดเรียงผักสดบริเวณหน้าร้าน</span>
+                    </div>
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m1-produce-chilli.jpg" alt="จัดเรียงสินค้าและป้ายราคาแผนกผัก" />
+                      <span class="photo-caption">คัดคุณภาพ จัดเรียงสินค้า และตรวจสอบป้ายราคา</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Monthly Card 2 (Slide 29): เดือนที่ 2 | Meat & Seafood -->
+              <article class="monthly-stack-card card-yellow" data-monthly-card="2" data-stack-pos="2">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">M2</span>
+                    <div>
+                      <h3>เดือนที่ 2 | Meat &amp; Seafood — บริหารสินค้าและสต็อก</h3>
+                      <p>กะบ่าย • 13.00 น. • ตรวจสต็อก Red Zone คัดคุณภาพ RTC และสอนงานพาร์ทไทม์</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">3 / 5 • เดือนที่ 2 (กะบ่าย)</span>
+                </header>
+
+                <div class="p7-split-body monthly-split-body">
+                  <ul class="swot-hero-slots monthly-slots">
+                    <li>
+                      <span class="slot-num">13:00</span>
+                      <span>เริ่มงานกะบ่ายในแผนก Meat &amp; Seafood — ตรวจสินค้าหน้าร้านและสต็อกหลังร้าน เพื่อวางแผนเติมเนื้อหมู เนื้อไก่ อาหารทะเล และไข่</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">Red Zone</span>
+                      <span>ตรวจปริมาณสินค้า Red Zone และวันหมดอายุ เพื่อกำหนดลำดับสินค้าที่ต้องนำออกจำหน่ายก่อน</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">RTC</span>
+                      <span>ตรวจคุณภาพสินค้าหน้าร้าน แยกสินค้าที่ไม่เหมาะกับการจำหน่ายตามปกติ และบรรจุทำ RTC เฉพาะสินค้าที่ยังผ่านเกณฑ์ ก่อนพ้นระยะจำหน่าย</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">สต็อก</span>
+                      <span>ปรับข้อมูลสต็อกให้ตรงกับสินค้าคงเหลือ และสอนงานพนักงานพาร์ทไทม์</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">เตรียมปลา</span>
+                      <span>เรียนรู้งานเตรียมปลาในรูปแบบต่าง ๆ เพื่อช่วยทดแทนพนักงานที่ไม่อยู่หรือพัก</span>
+                    </li>
+                  </ul>
+
+                  <div class="p7-photo-col">
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m2-meat-neat.jpg" alt="จัดเรียงเนื้อไก่สดในตู้แช่" />
+                      <span class="photo-caption">จัดเรียงเนื้อไก่สดให้เป็นระเบียบตามมาตรฐาน</span>
+                    </div>
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m2-meat-wide.jpg" alt="ดูแลสต็อกและหน้าร้าน Meat & Seafood" />
+                      <span class="photo-caption">ตรวจสต็อกและเติมสินค้าหน้าร้าน Meat &amp; Seafood</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Monthly Card 3 (Slide 30): เดือนที่ 2 | การปิดแผนก -->
+              <article class="monthly-stack-card card-black" data-monthly-card="3" data-stack-pos="3">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">M2</span>
+                    <div>
+                      <h3>เดือนที่ 2 | การปิดแผนก — ดูแลหน้าร้านและปิดงาน</h3>
+                      <p>Meat &amp; Seafood • 21.00 น. • ควบคุมคุณภาพระหว่างกะ เก็บเข้าห้องเย็น และทำความสะอาด</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">4 / 5 • เดือนที่ 2 (ปิดแผนก)</span>
+                </header>
+
+                <div class="p7-split-body monthly-split-body">
+                  <ul class="swot-hero-slots monthly-slots">
+                    <li>
+                      <span class="slot-num">ระหว่างกะ</span>
+                      <span>เติมและจัดเรียงสินค้าหน้าร้านอย่างสม่ำเสมอ ให้สินค้าดูเป็นระเบียบและน่าเลือกซื้อ</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">คัดคุณภาพ</span>
+                      <span>ติดตามวันหมดอายุและคุณภาพสินค้า หากไม่ผ่านเกณฑ์ให้นำออกจากพื้นที่จำหน่าย</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">ก่อนสิ้นวัน</span>
+                      <span>ตรวจสต็อกและดำเนินการ RTC ตามเกณฑ์ก่อนสิ้นวัน</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">21:00 น.</span>
+                      <span>ขั้นตอนปิดแผนก: นำเนื้อหมูและเนื้อไก่ที่ยังผ่านเกณฑ์จัดเก็บกลับเข้าห้องเย็น เพื่อเตรียมจำหน่ายวันถัดไปตามมาตรฐานบริษัท</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">ทำความสะอาด</span>
+                      <span>ล้างทำความสะอาดโต๊ะวางจำหน่ายสินค้าและจัดพื้นที่ให้พร้อมสำหรับการเปิดแผนกในวันถัดไป</span>
+                    </li>
+                  </ul>
+
+                  <div class="p7-photo-col">
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m2-seafood-clean.jpg" alt="ดูแลเคาน์เตอร์ซีฟู้ดและทำความสะอาด" />
+                      <span class="photo-caption">ดูแลเคาน์เตอร์ซีฟู้ดและทำความสะอาดพื้นที่ปิดแผนก</span>
+                    </div>
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m2-closing.jpg" alt="ขั้นตอนปิดแผนก Meat & Seafood และล้างทำความสะอาดโต๊ะ" />
+                      <span class="photo-caption">ขั้นตอนปิดแผนก 21.00 น. เก็บสินค้าเข้าห้องเย็นและล้างทำความสะอาด</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Monthly Card 4 (Slide 31): เดือนที่ 3 | Bakery -->
+              <article class="monthly-stack-card card-purple" data-monthly-card="4" data-stack-pos="4">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">M3</span>
+                    <div>
+                      <h3>เดือนที่ 3 | Bakery — หน้าที่และการเรียนรู้</h3>
+                      <p>ครึ่งเดือนแรก กะเช้า 05.00 น. • ครึ่งเดือนหลัง กะบ่าย • รับ-ขึ้นรูปขนม สั่งสินค้า และทำ RTC</p>
+                    </div>
+                  </div>
+                  <span class="swot-factor-pill">5 / 5 • เดือนที่ 3 (Bakery)</span>
+                </header>
+
+                <div class="p7-split-body monthly-split-body">
+                  <ul class="swot-hero-slots monthly-slots">
+                    <li>
+                      <span class="slot-num">เช้า 05:00</span>
+                      <span><strong>ครึ่งเดือนแรก (กะเช้า):</strong> ไปรับขนมจากลานโหลดสินค้า เติมและจัดเรียงขนมหน้าร้าน</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">ขึ้นรูป</span>
+                      <span>ช่วยพนักงานขึ้นรูปขนมบางชนิด และนำขนมที่อบเสร็จมาจัดเรียงเพื่อจำหน่ายช่วงเช้า</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">10:00 น.</span>
+                      <span>ตรวจคัดวันหมดอายุของสินค้า เรียนรู้การสั่งสินค้าร่วมกับพนักงาน จากนั้นทำลายสินค้าหมดอายุตามขั้นตอนบริษัท</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">กะบ่าย</span>
+                      <span><strong>ครึ่งเดือนหลัง (กะบ่าย):</strong> เติมและจัดเรียงขนม ตรวจวันหมดอายุ (โดยไม่มีหน้าที่อบขนม)</span>
+                    </li>
+                    <li>
+                      <span class="slot-num">18:00–21:00</span>
+                      <span>18.00 น. บรรจุขนมที่เข้าเกณฑ์เพื่อเตรียมทำ RTC เวลา 21.00 น. และหลังเสร็จงาน ทำความสะอาดจัดเตรียมพื้นที่สำหรับวันถัดไป</span>
+                    </li>
+                  </ul>
+
+                  <div class="p7-photo-col">
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m3-bakery.jpg" alt="จัดเรียงเบเกอรี่อบสดหน้าร้าน" />
+                      <span class="photo-caption">จัดเรียงเบเกอรี่อบสดในตู้กระจกและป้ายโปรโมชั่น</span>
+                    </div>
+                    <div class="p7-photo-slot has-photo">
+                      <img src="assets/work-m3-bakery-prep.jpg" alt="ช่วยขึ้นรูปขนมและเรียงถาดเตรียมอบช่วงเช้า" />
+                      <span class="photo-caption">ช่วยขึ้นรูปขนมและจัดเรียงถาดเตรียมอบช่วงเช้า</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             SLIDE 32: PROBLEMS & SOLUTIONS
+             ========================================== -->
+        <section class="slide slide-swot slide-problems" id="problemsSection">
+          <div class="wollo-swot-shell problems-shell">
+            <div class="wollo-hero-center">
+              <h2 class="wollo-hero-title swot-anim" style="--delay: 0.06s">
+                ปัญหาที่พบและแนวทางแก้ไข
+                <span>สรุปอุปสรรคจากการปฏิบัติงานจริงในแผนก Fresh Food และแนวทางการปรับปรุงแก้ไข</span>
+              </h2>
+            </div>
+
+            <div class="problems-grid swot-anim" style="--delay: 0.16s">
+              <!-- Problem & Solution 01 -->
+              <article class="problem-card card-purple">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">01</span>
+                    <div>
+                      <h3>การสต็อกและสั่งสินค้า</h3>
+                      <p>INVENTORY &amp; ORDERING • ความสมดุลของปริมาณสินค้า</p>
+                    </div>
+                  </div>
+                </header>
+
+                <div class="ps-stack">
+                  <div class="ps-box is-problem">
+                    <span class="ps-badge badge-problem">ปัญหาที่พบ</span>
+                    <p>
+                      การสต็อกสินค้าหรือการสั่งสินค้าบางครั้งไม่เพียงพอต่อความต้องการ แต่บางครั้งก็สั่งหรือมีสต็อกเยอะเกินความจำเป็น
+                    </p>
+                  </div>
+
+                  <div class="ps-arrow" aria-hidden="true">↓ แนวทางแก้ไข</div>
+
+                  <div class="ps-box is-solution">
+                    <span class="ps-badge badge-solution">วิธีแก้ปัญหา</span>
+                    <p>
+                      ตั้งแต่ช่วงเช้าควรมีการตรวจนับสต็อกอยู่เสมอ เพื่อตรวจสอบและพิจารณาว่าสินค้าไหนควรสั่งมาเพิ่มบ้าง หรือสินค้าไหนควรรีบผลักดันออกมาขาย ควบคู่ไปกับการดูความต้องการของลูกค้า
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Problem & Solution 02 -->
+              <article class="problem-card card-pink">
+                <div class="wollo-orbit-ring hero-ring-1" aria-hidden="true"></div>
+                <div class="wollo-orbit-ring hero-ring-2" aria-hidden="true"></div>
+
+                <header class="swot-hero-head">
+                  <div class="swot-hero-title-wrap">
+                    <span class="wollo-letter-pill hero-letter">02</span>
+                    <div>
+                      <h3>เวลาในการสอนและเรียนรู้งาน</h3>
+                      <p>ON-THE-JOB TRAINING • การจัดสรรเวลาเรียนรู้งานในสาขาใหญ่</p>
+                    </div>
+                  </div>
+                </header>
+
+                <div class="ps-stack">
+                  <div class="ps-box is-problem">
+                    <span class="ps-badge badge-problem">ปัญหาที่พบ</span>
+                    <p>
+                      เนื่องจากร้านมีขนาดใหญ่และทุกคนต่างมีหน้าที่รับผิดชอบของตนเอง ทำให้บางครั้งพี่ที่สอนงานไม่มีเวลามาสอนงานให้เรามากนัก
+                    </p>
+                  </div>
+
+                  <div class="ps-arrow" aria-hidden="true">↓ แนวทางแก้ไข</div>
+
+                  <div class="ps-box is-solution">
+                    <span class="ps-badge badge-solution">วิธีแก้ปัญหา</span>
+                    <p>
+                      หาช่วงเวลาที่พี่เลี้ยงว่างเพื่อเข้าไปเรียนรู้งาน หรือหาคนมาช่วยดูแลงานแทนชั่วคราว เพื่อให้มีเวลาไปเรียนรู้งานต่าง ๆ ได้อย่างต่อเนื่องและครบถ้วน
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="slide-indicator" id="slideIndicator">1 / 33</div>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="world3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
