@@ -1,0 +1,5 @@
+wrangler.jsonc
+server.js
+backup/
+.git/
+.gitignore
